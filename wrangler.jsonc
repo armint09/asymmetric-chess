@@ -1,0 +1,8 @@
+{
+  // Static-only Cloudflare Worker (Workers Static Assets, no main Worker script)
+  "name": "asymmetric-chess",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./public"
+  }
+}
